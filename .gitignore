@@ -1,0 +1,88 @@
+# =============================================================================
+# Git Ignore for Deep-POMCP (B.Tech Capstone Project)
+# =============================================================================
+
+# Unrelated Coursework (Clean Reference Free Denoising, Shift Algebra, Minor Project & ARIA)
+AI for text , image and video processing/
+AI Minor Project/
+Shift_Algebra_Paper/
+DATASET_LINKS.txt
+Page2_Planned_Experiment.tex
+Problem_Statement_and_Literature_Review.tex
+Two_Page_Proposal.tex
+project/intention-sharing-orbital/
+project/workspace-01a106db-73d2-71cf-8f7f-b3ad051ea41a/
+workspace-*/
+project/workspace-*/
+opeg_partial_observability_study/
+opeg_belief_sharing_study/
+project/ARIA_*
+project/RL_aftermidsem*
+project/deep_rl_miguel.pdf
+project/Group8_Midsem (3).pptx
+
+# External Cloned Simulators
+robotarium_python_simulator/
+
+# Personal / Duplicate Scratch Files
+/naithen sign.png
+/main (3).tex
+/National_Institute_of_Technology,_Calicut_Logo.png
+/cooperative_benchmarks_table.png
+
+# Python & Environment
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+env/
+venv/
+.venv/
+ENV/
+*.egg-info/
+.pytest_cache/
+
+# Large Datasets & Dumps (>25MB)
+*.npz
+*.pt
+*.bin
+*.tar.gz
+*.zip
+*.mp4
+
+# Exclude Root-Level Downloaded Papers & Presentations
+/*.pdf
+/*.pptx
+chumma.py
+.dist/
+
+# Large Simulation Run Logs (Keep benchmark summary CSVs)
+mission_logs*.csv
+logs_astar.csv
+
+# LaTeX Compilation Artifacts
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.synctex.gz
+*.toc
+*.fls
+*.fdb_latexmk
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+Desktop.ini
+.vscode/
+.idea/
+.gemini/
+
+# Keep Trained Neural Weights
+!project/deep_pomcp_weights.pth
+!project/deep_pomcp_weights_v2.pth
+!project/deep_pomcp_weights_v1_backup.pth
+!project/rl_evader_weights/*.pth
+!project/hier_mappo_weights/*.pth
+!project/mappo_weights/*.pth
